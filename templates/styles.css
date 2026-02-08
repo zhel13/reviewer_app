@@ -1,0 +1,77 @@
+*, *::after, *::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+.item-link{
+    text-decoration: none;
+    color: lightgray;
+}
+
+html{
+    background-color: lightgrey;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    background-color: white;
+    margin: 1em 2em;
+}
+
+.header .mainTitle{
+    color: rgb(41, 186, 41);
+    margin: 0.5em 1em;
+}
+.header .list{
+    background-color: rgb(60, 60, 60);
+    color: lightgray;
+
+}
+
+.header .list .item{
+    border-bottom: 2px solid lightgrey;
+    padding: 1rem;
+    text-align: center;
+
+}
+.main{
+    padding: 2rem;
+}
+
+.main .articleHeader, .main .articleText{
+    margin-bottom: 1rem;
+}
+
+.footer{
+    background-color:rgb(60, 60, 60);
+    color: lightgray;
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (min-width: 1000px){
+    .header .list{
+        display: flex;
+
+    }
+    .header .list .item{
+        border-bottom: none;
+        text-align: center;
+        flex-grow: 1;
+
+    }
+    .main{
+        display: flex;
+        gap: 1rem;
+
+    }
+
+}
